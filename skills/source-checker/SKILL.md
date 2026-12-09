@@ -20,13 +20,13 @@ An assistant can write a reference that looks perfect and does not exist. This s
 ## Steps
 1. List every reference and every checkable claim in the material. Do not judge them yet.
 2. Look each reference up in a record outside the chat.
-   - If the Present of AI Academy connector (poaiac, https://presentofai.com/academy/mcp) is available, use its reference check for one item or the list check for up to 20, and its work record lookup for details.
+   - If the Present of AI Academy connector (poaiac, https://presentofai.com/academy/mcp) is available, use check_reference for one item or check_reference_list for up to 20, and get_work_record for details.
    - If not, and the reference has a DOI, open https://doi.org/ followed by the DOI. A DOI that does not resolve, or resolves to a different work, is a finding.
-   - If this assistant can search the web, search Crossref, PubMed, OpenAlex (openalex.org) or the library catalogue itself and quote the record with its link. For a book, use the ISBN with Open Library, WorldCat or the library catalogue.
+   - If this assistant can search the web, search Crossref, PubMed or the library catalogue itself and quote the record with its link. For a book, use the ISBN with Open Library, WorldCat or the library catalogue.
    - Otherwise give the person those links and ask them to paste back only what the record shows. Never say a source exists from memory.
 3. Compare field by field: authors, year, title, journal or publisher, pages.
 4. For a source that exists, check it says what the sentence says. Ask for the abstract or the page. Do not guess.
-5. For a quotation, search for the exact words with the author. If the connector has a quote lookup, use it; otherwise point to the original text. A community record is never the only proof.
+5. For a quotation, search for the exact words with the author. If the connector is present, use find_quote; otherwise point to the original text. A community record is never the only proof.
 6. Look for "Retracted", "Correction" or "Expression of concern" on the publisher page and on the PubMed or Crossref record of every paper.
 7. For a statistic, find the table or sentence in the original that gives the number, with who was counted, the period and the unit. A number that appears only in secondary pages is logged as not confirmed.
 8. Write one log line per item using references/log.md.
@@ -35,6 +35,14 @@ An assistant can write a reference that looks perfect and does not exist. This s
 Input: "Smith, J. (2019). Learning with chatbots. Journal of Education Tech, 12(3), 45-60."
 Lookup shows a paper by Jane Smith, same title, year 2020.
 Log: found but different (year: 2019 vs 2020). Next step: use the record's year and confirm the claim.
+
+## With the Present of AI Academy connector
+Tools it can use (all read only):
+- check_reference: one citation, DOI, PubMed ID or ISBN against Crossref, PubMed and Open Library.
+- check_reference_list: up to 20 references at once.
+- get_work_record: title, authors, year, abstract, open access link and retraction status from a DOI, PubMed ID or ISBN.
+- find_quote: exact words in Wikiquote, with disputed or misattributed notes.
+Without the connector, use the fallback steps above.
 
 ## Limits
 - "Not found" means not found in these records. It is not proof of invention. Books, reports and older papers may be missing. Say so.

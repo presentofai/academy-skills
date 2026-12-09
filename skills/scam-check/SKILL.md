@@ -30,6 +30,13 @@ Confirm on a channel you already had: a phone number you saved, a website you ty
 ## Example
 Ticks: unusual sender, urgency, new bank details. Pattern: payment redirection. Rule: call the supplier on the saved number before paying.
 
+## With the Present of AI Academy connector
+Tools it can use:
+- check_scam_signs: send only the ticked signs and the country (us or au). It returns patterns the signs fit, the one rule, steps and where to report.
+- lookup_official_contact: official bodies for scam reporting, privacy, consumer protection, online safety or cybercrime.
+- get_template: call-back-script and safe-word-plan.
+Without the connector, use references/signs.md.
+
 ## Limits
 - No signs ticked does not mean safe. Keep the one rule for money and codes.
 - You cannot see the sender. Never say a message is certainly a scam or certainly safe. Say "this fits the pattern of ..." and keep the one rule.

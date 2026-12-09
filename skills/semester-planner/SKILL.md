@@ -33,6 +33,12 @@ Assistants miscount dates. This skill makes the dates checkable.
 ## Example
 Outline says "Quiz, Tuesday 3 March". The real weekday of 3 March that year is Wednesday. Flag it: "date and weekday disagree; check the outline."
 
+## With the Present of AI Academy connector
+Tools it can use:
+- check_dates: whether each date exists, the real weekday, mismatches, days apart and items outside the term.
+- build_calendar_file: titles and dates in, an .ics file out. Nothing is stored.
+Without the connector, use the fallback steps above.
+
 ## Limits
 - A written date can be wrong in the outline itself. The check finds disagreements; it cannot say which part is right.
 - Time zones: ask for the person's zone before making the file.

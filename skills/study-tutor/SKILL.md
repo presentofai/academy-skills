@@ -28,6 +28,14 @@ metadata:
 ## Example
 Question: "What should you check first when a chatbot gives you a reference?" Learner: "I don't know." Hint: "Where does the original record live?" 
 
+## With the Present of AI Academy connector
+Tools it can use:
+- list_academy_courses: courses, modules and links.
+- get_academy_module: outcome, lesson takeaways and tasks for one module.
+- get_practice_quiz: practice questions without answers.
+- check_quiz_answer: right or wrong, the correct choice and the reason.
+Without the connector, use the fallback steps above.
+
 ## Limits
 - Do not guess a question's answer when the source is missing. Say what is missing.
 - Keep questions to the material.

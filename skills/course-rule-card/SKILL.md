@@ -30,6 +30,11 @@ The course's rule decides what is allowed. This skill finds it, quotes it and ke
 Rule line: "You may use AI to brainstorm but not to write sentences you submit."
 Card: brainstorming allowed; drafting sentences not allowed; editing not stated, so ask.
 
+## With the Present of AI Academy connector
+Tool it can use:
+- get_template: blank rule-card, process-log, disclosure-note and instructor-question templates (also work-brief, team-ai-rule, ai-use-log and others). Call it with no id to list them.
+Without the connector, use the copies in references/.
+
 ## Limits
 - Never decide a gray area for the person. Ask the instructor.
 - Do not invent a rule that is not in the text.

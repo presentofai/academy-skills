@@ -27,6 +27,14 @@ metadata:
 Headline (made up for this example): "AI will cut 30 percent of accounting jobs."
 Four questions: Which jobs? Which years? 30 percent of what, and versus what? Who made the estimate? If any answer is missing, say the claim cannot be judged yet.
 
+## With the Present of AI Academy connector
+Tools it can use (US data from O*NET and the Bureau of Labor Statistics):
+- search_occupations: find the O*NET code from a job title.
+- get_occupation_tasks: the official task list with importance ratings.
+- compare_task_list: up to 40 task lines against the official list.
+- get_occupation_outlook: jobs, projected growth with its period, openings and median wage.
+Without the connector, use the fallback steps above.
+
 ## Limits
 - Official lists describe a typical job, not every workplace. Say so.
 - Outlook numbers are projections with a date. Always show the period.

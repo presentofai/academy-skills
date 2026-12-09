@@ -37,7 +37,7 @@ Cleaned: "[PERSON A], [STUDENT ID], got [GRADE] on the report for [TEACHER]."
 
 ## Limits
 - Covering is not perfect. The person is the last check.
-- If the connector has a privacy guide, its link may help; this skill works without it.
+- This skill uses no connector tools. Nothing is sent anywhere.
 
 ## Tests for the person installing this skill
 The assistant does not run these unless asked.

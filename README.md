@@ -1,6 +1,6 @@
 # Present of AI Academy skills
 
-Eight skills for study and work, written in the Agent Skills format (a folder with a SKILL.md file). Every skill works without the connector. An optional connector (poaiac) is being built at https://presentofai.com/academy/mcp and is not live yet; when it is, the skills use it for public lookups.
+Eight skills for study and work, written in the Agent Skills format (a folder with a SKILL.md file). Every skill works without the connector. The optional Present of AI Academy connector (poaiac) is live at https://presentofai.com/academy/mcp (docs: https://presentofai.com/academy/connector). The skills use it for public lookups from Crossref, PubMed, doi.org, Open Library, Wikiquote, and bundled O*NET and BLS data.
 
 Licence: CC BY 4.0, attribution "Present of AI". Current install steps and updates: https://presentofai.com/academy
 
@@ -8,12 +8,12 @@ Licence: CC BY 4.0, attribution "Present of AI". Current install steps and updat
 
 | Skill | What it does | Connector tools it can use |
 |---|---|---|
-| source-checker | Looks up each reference, quotation or statistic in public records and logs it as found and matching, found but different, or not found | reference check, reference list check, work record, quote lookup |
-| field-scout | Explores a job by its official task list, compares a chatbot's list with it, asks four questions of a jobs headline | occupation search, task list, task comparison, outlook |
-| semester-planner | Builds one dated table from course outlines, rechecks weekdays and counts, makes a calendar file | date check, calendar file |
-| course-rule-card | Quotes a course's AI rule word for word, fills a rule card, starts a process log, drafts a disclosure or a question to the instructor | templates |
-| scam-check | Ticks the signs of a scam, applies the one rule (confirm on a channel you already had), gives steps and the official place to report | scam signs, official contacts |
-| study-tutor | One question at a time, hint first, practice quizzes from Academy modules | course list, module, practice quiz, answer check |
+| source-checker | Looks up each reference, quotation or statistic in public records and logs it as found and matching, found but different, or not found | check_reference, check_reference_list, get_work_record, find_quote |
+| field-scout | Explores a job by its official task list, compares a chatbot's list with it, asks four questions of a jobs headline | search_occupations, get_occupation_tasks, compare_task_list, get_occupation_outlook |
+| semester-planner | Builds one dated table from course outlines, rechecks weekdays and counts, makes a calendar file | check_dates, build_calendar_file |
+| course-rule-card | Quotes a course's AI rule word for word, fills a rule card, starts a process log, drafts a disclosure or a question to the instructor | get_template |
+| scam-check | Ticks the signs of a scam, applies the one rule (confirm on a channel you already had), gives steps and the official place to report | check_scam_signs, lookup_official_contact, get_template |
+| study-tutor | One question at a time, hint first, practice quizzes from Academy modules | list_academy_courses, get_academy_module, get_practice_quiz, check_quiz_answer |
 | work-check | Compares a draft with its source for changed names, numbers, dates, promises and lost "not" words | none |
 | strip-before-paste | Finds and covers private details before text is pasted anywhere | none |
 
