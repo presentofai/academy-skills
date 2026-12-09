@@ -1,0 +1,12 @@
+{
+  "name": "present-of-ai",
+  "owner": {
+    "name": "Present of AI"
+  },
+  "plugins": [
+    {
+      "name": "present-of-ai-academy",
+      "source": "./"
+    }
+  ]
+}

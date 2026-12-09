@@ -1,0 +1,11 @@
+{
+  "name": "present-of-ai-academy",
+  "version": "1.0.0",
+  "description": "Present of AI Academy skills and the poaiac connector for study and work.",
+  "mcpServers": {
+    "poaiac": {
+      "httpUrl": "https://presentofai.com/academy/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

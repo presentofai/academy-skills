@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "poaiac": {
+      "type": "http",
+      "url": "https://presentofai.com/academy/mcp"
+    }
+  }
+}
