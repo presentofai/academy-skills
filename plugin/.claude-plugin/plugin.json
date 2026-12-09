@@ -1,0 +1,21 @@
+{
+  "name": "present-of-ai-academy",
+  "displayName": "Present of AI Academy",
+  "version": "1.0.0",
+  "description": "Eight study and work skills from Present of AI Academy: source checker, field scout, semester planner, course rule card, scam check, study tutor, work check and strip before paste. Works with or without the poaiac connector.",
+  "author": {
+    "name": "Present of AI",
+    "url": "https://presentofai.com"
+  },
+  "homepage": "https://presentofai.com/academy",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "education",
+    "study",
+    "sources",
+    "privacy",
+    "scams"
+  ],
+  "privacyPolicyUrl": "https://presentofai.com/privacy",
+  "repository": "https://github.com/presentofai/academy-skills"
+}

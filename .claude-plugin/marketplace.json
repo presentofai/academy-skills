@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "present-of-ai-academy",
-      "source": "./"
+      "source": "./plugin"
     }
   ]
 }

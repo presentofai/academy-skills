@@ -53,7 +53,7 @@ for (const s of skills) {
 const textFiles = [];
 const walk = (dir) => {
   for (const e of readdirSync(dir)) {
-    if (['.git', 'dist', 'node_modules'].includes(e) || e === '.DS_Store' || e === 'LICENSE') continue;
+    if (['.git', 'dist', 'node_modules', 'plugin'].includes(e) || e === '.DS_Store' || e === 'LICENSE') continue;
     const p = join(dir, e);
     if (statSync(p).isDirectory()) walk(p); else if (/\.(md|json|mjs|txt|toml)$/.test(e)) textFiles.push(p);
   }
@@ -89,7 +89,9 @@ for (const s of skills) {
 zip(join(root, 'skills'), join(dist, 'skill-zips', 'all-skills.zip'), ...skills);
 
 // 3. Claude plugin bundle: .claude-plugin/plugin.json, skills/, .mcp.json
-const claude = join(dist, 'claude-plugin', NAME);
+// The committed plugin/ folder at the repo root is the clean plugin (no scripts); the marketplace points at it.
+const claude = join(root, 'plugin');
+rmSync(claude, { recursive: true, force: true });
 mkdirSync(join(claude, '.claude-plugin'), { recursive: true });
 cpSync(join(root, '.claude-plugin', 'plugin.json'), join(claude, '.claude-plugin', 'plugin.json'));
 cpSync(join(root, '.claude-plugin', 'icon.png'), join(claude, '.claude-plugin', 'icon.png'));
@@ -97,7 +99,7 @@ cpSync(join(root, '.mcp.json'), join(claude, '.mcp.json'));
 copySkills(join(claude, 'skills'));
 copyCommon(claude);
 cpSync(join(root, 'README.md'), join(claude, 'README.md'));
-zip(join(dist, 'claude-plugin'), join(dist, `${NAME}-claude-plugin.zip`), NAME);
+zip(root, join(dist, `${NAME}-claude-plugin.zip`), 'plugin');
 
 // 4. ChatGPT plugin bundle. Only fields confirmed on OpenAI's submission page are written.
 //    The MCP config file shape is NOT confirmed, so the server URL goes in the notes file.
