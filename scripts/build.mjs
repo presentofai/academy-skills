@@ -92,6 +92,7 @@ zip(join(root, 'skills'), join(dist, 'skill-zips', 'all-skills.zip'), ...skills)
 const claude = join(dist, 'claude-plugin', NAME);
 mkdirSync(join(claude, '.claude-plugin'), { recursive: true });
 cpSync(join(root, '.claude-plugin', 'plugin.json'), join(claude, '.claude-plugin', 'plugin.json'));
+cpSync(join(root, '.claude-plugin', 'icon.png'), join(claude, '.claude-plugin', 'icon.png'));
 cpSync(join(root, '.mcp.json'), join(claude, '.mcp.json'));
 copySkills(join(claude, 'skills'));
 copyCommon(claude);

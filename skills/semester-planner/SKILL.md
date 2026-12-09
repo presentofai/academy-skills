@@ -26,7 +26,7 @@ Assistants miscount dates. This skill makes the dates checkable.
 4. Show every mismatch and ask the person to confirm against the original. Do not fix it silently.
 5. Look for clashes: two items on one day, or three in one week.
 6. Make a calendar file.
-   - With the connector, send titles and dates only and ask for the calendar file.
+   - With the connector, send titles, dates and the time zone only, and ask for the calendar file.
    - Without it, produce the events as a plain table and walk the person through adding them in their own calendar, or write a standard .ics file in the chat.
 7. Recount at the end: total items in the outline versus total in the table.
 

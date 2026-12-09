@@ -43,7 +43,7 @@ Needs Node 18 or later, the system `zip` command and `ruby` or `python3` with Py
 ## Install, by platform (topic level)
 
 - **Claude, one skill:** in Claude, open Plugins in the sidebar, then Add, then Upload plugin (older layout: Customize, Skills, Create skill, Upload a skill) and choose a ZIP from dist/skill-zips. Needs Code execution and file creation turned on in Settings, Capabilities.
-- **Claude Code, plugin:** add the plugin folder from dist/claude-plugin, or once the repository is public: `/plugin install present-of-ai-academy --marketplace <owner>/<repo>` (the repository holds .claude-plugin/marketplace.json). Check it with `claude plugin validate`.
+- **Claude Code, plugin:** add the plugin folder from dist/claude-plugin, or install it: `/plugin install present-of-ai-academy --marketplace presentofai/academy-skills` (the repository holds .claude-plugin/marketplace.json). Check it with `claude plugin validate`.
 - **ChatGPT:** custom GPTs are being replaced by plugins. The ChatGPT bundle is a draft; submission needs the owner's approval and a verified organisation. Until then, paste a skill's text into a chat, or add the connector URL as a custom connector.
 - **Gemini app:** upload a skill's SKILL.md in the web app or the Mac app. Zip upload was not confirmed.
 - **Gemini CLI:** install the extension folder from dist/gemini-extension. Gemini CLI was replaced by Antigravity CLI on 18 June 2026 for unpaid and Google One users; these extension steps apply to Gemini CLI only.

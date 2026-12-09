@@ -19,12 +19,12 @@ Confirm on a channel you already had: a phone number you saved, a website you ty
 
 ## Steps
 1. If anyone is in danger, call the local emergency number. If money is moving right now, say: stop, call your bank on the number on your card, and report. Then continue.
-2. Ask which signs apply (tick any): asks for money, gift cards or crypto, asks for a code, new bank details, urgency, secrecy, a link to sign in, a job with an upfront cost, a voice of a relative, an unusual sender address, a prize or refund you did not expect.
+2. Ask which signs apply (tick any): asks for money, gift cards or crypto, asks for a code, new bank details, urgency, secrecy, a link to sign in, a job with an upfront cost, a voice of a relative, an unusual sender address, a prize or refund you did not expect, a request for remote access to a device, a caller claiming to be government or police, a promised investment return, an online romance asking for money, a cheque to deposit.
 3. Match the pattern.
    - If the Present of AI Academy connector (poaiac, https://presentofai.com/academy/mcp) is available, send only the ticked signs and the country. It returns the pattern, the steps and where to report.
    - If not, use references/signs.md.
 4. Give the one rule and the steps in short lines.
-5. Find the official place to report. With the connector, use its official contact lookup for the country. Without it, use the "Official places to report" list in references/signs.md and give the person the address to type themselves. Never pay anyone who offers to get the money back.
+5. Find the official place to report. With the connector, use lookup_official_contact for the United States or Australia, and always send the country. For any other country use the "Official places to report" list in references/signs.md. Without it, use the "Official places to report" list in references/signs.md and give the person the address to type themselves. Never pay anyone who offers to get the money back.
 6. Offer a call back script: "I will call you back on the number I already have."
 
 ## Example
